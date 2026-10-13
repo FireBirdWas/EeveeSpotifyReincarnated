@@ -16,7 +16,8 @@
           "downloadURL": "https://github.com/FireBirdWas/EeveeSpotifyReincarnated/releases/download/v7.0.0/EeveeSpotify-9.1.90.ipa",
           "localizedDescription": "Build personnel EeveeSpotifyReincarnated pour Spotify 9.1.90."
         }
-      ]
+      ],
+      "iconURL": "https://raw.githubusercontent.com/FireBirdWas/EeveeSpotifyReincarnated/main/AppIcon.png"
     }
   ],
   "news": []
