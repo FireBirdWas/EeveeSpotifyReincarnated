@@ -1,0 +1,23 @@
+{
+  "name": "FireBirdWas EeveeSpotify",
+  "identifier": "com.firebirdwas.eeveespotify.source",
+  "sourceURL": "https://raw.githubusercontent.com/FireBirdWas/EeveeSpotifyReincarnated/main/apps.json",
+  "apps": [
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "FireBirdWas",
+      "subtitle": "EeveeSpotify build personnel",
+      "localizedDescription": "Build EeveeSpotifyReincarnated basee sur Spotify 9.1.90.",
+      "versions": [
+        {
+          "version": "9.1.90",
+          "date": "2026-10-13",
+          "downloadURL": "https://github.com/FireBirdWas/EeveeSpotifyReincarnated/releases/download/v7.0.0/EeveeSpotify-9.1.90.ipa",
+          "localizedDescription": "Build personnel EeveeSpotifyReincarnated pour Spotify 9.1.90."
+        }
+      ]
+    }
+  ],
+  "news": []
+}
